@@ -178,21 +178,6 @@
     .estat.daurat { color: var(--daurat); border-color: rgba(232,179,106,.4); }
     .estat.gris   { color: var(--text-suau); }
 
-    /* Portada buida de "Shape of Nothing" */
-    .buida {
-      display: flex; flex-direction: column; justify-content: center; align-items: center;
-      background: radial-gradient(circle at 50% 50%, #111118 0%, #050507 70%);
-      border: 1px solid var(--linia); text-align: center;
-    }
-    .buida .cercle {
-      display: block; width: 38%; aspect-ratio: 1; border-radius: 50%;
-      border: 1px solid rgba(255,255,255,.08);
-      animation: buit 9s ease-in-out infinite;
-    }
-    @keyframes buit { 0%,100% { transform: scale(.9); opacity: .3; } 50% { transform: scale(1.05); opacity: .9; } }
-    .buida .titol { margin-top: 26px; font-weight: 200; letter-spacing: .4em; font-size: .8rem; text-transform: uppercase; }
-    .buida .pendent { margin-top: 6px; font-size: .65rem; letter-spacing: .3em; text-transform: uppercase; color: #6a6775; }
-
     /* Bloc gran de Delusions */
     .publicat {
       margin-top: 90px; padding-top: 60px; border-top: 1px solid var(--linia);
@@ -366,15 +351,11 @@
         </article>
 
         <article class="disc revela">
-          <!-- Quan tinguis la portada, canvia tot aquest bloc <div class="portada buida">…</div> per:
-               <div class="portada"><span class="estat gris">2027</span><img src="shape-of-nothing.jpg" alt="Shape of Nothing cover"></div> -->
-          <div class="portada buida">
-            <span class="cercle"></span>
-            <span class="titol">Shape of Nothing</span>
-            <span class="pendent">Coming soon</span>
+          <div class="portada">
+            <img src="shape-of-nothing.jpg" alt="Shape of Nothing cover" width="1080" height="1080" loading="lazy">
           </div>
           <h3>Shape of Nothing</h3>
-          <p class="info">Album · TBD</p>
+          <p class="info">Album · Coming soon</p>
           <p class="desc">A descent into the underground. Dark, hypnotic and introspective techno exploring the depths of inner chaos and contradiction. Nothing is quite what it seems.</p>
         </article>
       </div>
