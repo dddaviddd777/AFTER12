@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AFTER 12</title>
   <!-- Logo de la pestanya i de l'app instal·lada -->
-  <link rel="icon" type="image/png" sizes="32x32" href="neon-32.png">
-  <link rel="apple-touch-icon" href="neon-192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="neon-round-32.png">
+  <link rel="apple-touch-icon" href="neon-round-192.png">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#07070a">
   <meta name="description" content="AFTER 12 · Hypnotic deep house and techno.">
@@ -51,6 +51,7 @@
       background: linear-gradient(to bottom, rgba(7,7,10,.85), rgba(7,7,10,0));
     }
     .menu .logo { display: block; border-radius: 50%; }
+    .menu .logo:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
     .menu .logo img { display: block; width: 52px; height: 52px; border-radius: 50%; }
     .menu nav { display: flex; gap: 22px; }
     .menu nav a {
@@ -264,7 +265,7 @@
 <body>
 
   <header class="menu">
-    <a href="#inici" class="logo"><img src="after-12-neon.png" width="52" height="52" alt="AFTER 12"></a>
+    <a href="https://open.spotify.com/artist/6tX7H9lWKYPhvaBl6kM4KD" class="logo" target="_blank" rel="noopener" aria-label="AFTER 12 on Spotify"><img src="neon-round-192.png" width="52" height="52" alt="AFTER 12"></a>
     <nav>
       <a href="#bio">Bio</a>
       <a href="#discografia">Music</a>
