@@ -179,6 +179,7 @@
     .estat.gris   { color: var(--text-suau); }
 
     /* Bloc gran de Delusions */
+    #echoes-into-light { scroll-margin-top: 40px; }
     .publicat {
       margin-top: 90px; padding-top: 60px; border-top: 1px solid var(--linia);
       display: grid; gap: 50px; grid-template-columns: 1fr 1fr; align-items: start;
@@ -283,12 +284,12 @@
     <!-- ✏️ FRASE DE L'INICI -->
     <p class="frase">Hypnotic deep house &amp; techno</p>
 
-    <a href="#discografia" class="destacat">
-      <img src="echoes-into-light.jpg" alt="Echoes into Light cover">
+    <a href="#echoes-into-light" class="destacat">
+      <img src="echoes-into-light.jpg" alt="Echoes Into Light cover">
       <span>
-        <small>Next release</small>
-        <strong>Echoes into Light</strong>
-        <em>Coming soon · 2026</em>
+        <small>Latest release</small>
+        <strong>Echoes Into Light</strong>
+        <em>Out now · Listen</em>
       </span>
     </a>
 
@@ -331,11 +332,11 @@
         </article>
 
         <article class="disc revela">
-          <div class="portada">
-            <span class="estat rosa">Coming soon</span>
-            <img src="echoes-into-light.jpg" alt="Echoes into Light cover" loading="lazy">
-          </div>
-          <h3>Echoes into Light</h3>
+          <a class="portada" style="display:block" href="#echoes-into-light" aria-label="Listen to Echoes Into Light">
+            <span class="estat verd">Out now</span>
+            <img src="echoes-into-light.jpg" alt="Echoes Into Light cover" loading="lazy">
+          </a>
+          <h3>Echoes Into Light</h3>
           <p class="info">Album · 2026</p>
           <p class="desc">The return. A journey through captivating vocals, deep atmospheres and hypnotic grooves, where darkness gradually gives way to light.</p>
         </article>
@@ -358,6 +359,44 @@
           <p class="info">Album · Coming soon</p>
           <p class="desc">A descent into the underground. Dark, hypnotic and introspective techno exploring the depths of inner chaos and contradiction. Nothing is quite what it seems.</p>
         </article>
+      </div>
+
+      <!-- Echoes Into Light en detall -->
+      <div class="publicat revela" id="echoes-into-light">
+        <div class="portada">
+          <img src="echoes-into-light.jpg" alt="Echoes Into Light cover" loading="lazy">
+        </div>
+        <div>
+          <h3>Echoes Into Light</h3>
+          <p class="info">Album · 2026 · 12 tracks</p>
+          <ol class="temes">
+            <li>Lost in the Light</li>
+            <li>Liquid State</li>
+            <li>So Glad</li>
+            <li>Only Motion</li>
+            <li>Let You Go</li>
+            <li>Deep in the Stars</li>
+            <li>Echoes Into Light</li>
+            <li>Maybe Magic</li>
+            <li>Surrended to the Motion</li>
+            <li>Fading Glow</li>
+            <li>Into the blue</li>
+            <li>Be Alright</li>
+          </ol>
+          <div class="botons">
+            <a class="boto spotify" href="https://open.spotify.com/album/2KuzCDNsK5xRzrDsKUE9FL" target="_blank" rel="noopener">Spotify</a>
+            <a class="boto apple" href="https://music.apple.com/es/album/echoes-into-light/6852078049" target="_blank" rel="noopener">Apple Music</a>
+            <a class="boto youtube" href="https://music.youtube.com/playlist?list=OLAK5uy_mSzRv841w_5wlHGJpyPryv6HoVFDcNu5A" target="_blank" rel="noopener">YouTube Music</a>
+            <a class="boto amazon" href="https://music.amazon.com/albums/B0HWK195LG" target="_blank" rel="noopener">Amazon Music</a>
+            <a class="boto youtube" href="https://www.youtube.com/playlist?list=OLAK5uy_mSzRv841w_5wlHGJpyPryv6HoVFDcNu5A" target="_blank" rel="noopener">YouTube</a>
+            <a class="boto" href="https://too.fm/kynlvpo" target="_blank" rel="noopener">More services</a>
+          </div>
+        </div>
+        <div class="reproductor">
+          <iframe src="https://open.spotify.com/embed/album/2KuzCDNsK5xRzrDsKUE9FL?utm_source=generator&theme=0"
+                  height="352" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                  loading="lazy" title="Echoes Into Light on Spotify"></iframe>
+        </div>
       </div>
 
       <!-- Delusions en detall -->
